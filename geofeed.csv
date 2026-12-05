@@ -1,5 +1,5 @@
 # RFC 8805 Self-Published IP Geolocation Feed for AS217910 (2a0c:b641:10f0::/44)
-# Geofeed https://yb-cs.github.io/as217910-geofeed/geofeed.csv
+# Geofeed https://geofeed.nexamind.info/geofeed.csv
 # Maintainer: NEXAMIND-MNT | Scheme: Per-/56 9-Country Interleaved (/59 + /60, 100% coverage)
 # Columns: ip_prefix,country_code,region_code,city,postal_code
 2a0c:b641:10f0::/59,MA,MA-06,Casablanca,
